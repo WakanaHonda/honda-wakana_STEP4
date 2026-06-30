@@ -29,10 +29,10 @@
     } elseif (!preg_match("/^[ぁ-んァ-ヶー一-龠a-zA-Z]+$/u", $name)) {
         $name_error = "名前はひらがな、カタカナ、漢字、英字のみ使用できます。";
     }
-    if (empty($age)) {
-        $age_error = "年齢を入力してください。";
+    if ($age === "") {
+        $age_error = "年齢を入力してください。<br>";
     } elseif ($age < 0 || $age > 150) {
-        $age_error = "年齢は0から150の間で入力してください。";
+        $age_error = "年齢は0から150の間で入力してください。<br>";
     }
     if (empty($phone)) {
         $phone_error = "電話番号を入力してください。";
